@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Golden Crust Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Golden Crust Bakery</a>
+        <input type="checkbox" id="nav-toggle-checkbox" style="display:none;">
+        <label for="nav-toggle-checkbox" class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Page Title -->
+        <section class="page-header text-center fade-in">
+            <div class="container">
+                <h1 style="color: var(--clr-brown); font-size: 3rem; margin-bottom: 1rem;">Get In Touch</h1>
+                <p>We'd love to hear from you! Whether it's an inquiry, bulk order, or custom cake request.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form and Details -->
+        <section class="section pt-0 fade-in">
+            <div class="container">
+                <div class="grid-2 contact-grid">
+
+                    <!-- Contact Details Side -->
+                    <div class="glass-card contact-details">
+                        <h2>Contact Information</h2>
+                        <p style="margin-bottom: 2rem;">Reach out to us directly or drop by our store for a fresh bite!
+                        </p>
+
+                        <div class="info-block">
+                            <h4><i class="icon">📍</i> Address</h4>
+                            <p>25 Flower Road,<br>Colombo 07, Sri Lanka</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h4><i class="icon">📞</i> Phone</h4>
+                            <p>+94 77 456 7890</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h4><i class="icon">📧</i> Email</h4>
+                            <p>info@goldencrustbakery.com</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h4><i class="icon">🕒</i> Opening Hours</h4>
+                            <p>Monday – Sunday<br>7:00 AM – 9:00 PM</p>
+                        </div>
+
+                        <div class="social-wrapper" style="margin-top: 2rem;">
+                            <h4>Follow Us</h4>
+                            <div class="social-links" style="margin-top: 0.5rem;">
+                                <a href="#">Fb</a>
+                                <a href="#">Ig</a>
+                                <a href="#">Tt</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Side -->
+                    <div class="glass-card">
+                        <h2 style="margin-bottom: 1.5rem;">Send a Message</h2>
+                        <form action="#" method="POST" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" class="form-control" required
+                                    placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" class="form-control" required
+                                    placeholder="john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required
+                                    placeholder="How can we help you?"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section pt-0 fade-in text-center" style="padding-bottom: 6rem;">
+            <div class="container">
+                <div class="glass-card map-container">
+                    <h2 style="margin-bottom: 2rem;">Find Us Here</h2>
+                    <!-- Placeholder for actual Google Map iframe -->
+                    <div class="map-placeholder">
+                        <p>Google Map Integration</p>
+                        <p style="font-size: 0.9rem;">(25 Flower Road, Colombo 07)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Golden Crust Bakery</h3>
+                    <p>Freshly Baked Happiness Every Day.</p>
+                    <p style="margin-top: 1rem;">25 Flower Road,<br>Colombo 07, Sri Lanka</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Menu & Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#">Fb</a>
+                        <a href="#">Ig</a>
+                        <a href="#">Tt</a>
+                    </div>
+                    <p style="margin-top: 1.5rem;">+94 77 456 7890<br>info@goldencrustbakery.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Golden Crust Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local specific CSS for Contact -->
+    <style>
+        .page-header {
+            padding: 4rem 0 2rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .pt-0 {
+            padding-top: 0 !important;
+        }
+
+        .contact-grid {
+            gap: 3rem;
+        }
+
+        .info-block {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-block h4 {
+            margin-bottom: 0.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-style: normal;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--clr-brown);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.8);
+            border-color: var(--clr-brown);
+            box-shadow: 0 0 10px rgba(166, 123, 91, 0.2);
+        }
+
+        .map-container {
+            padding: 2rem;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: rgba(166, 123, 91, 0.1);
+            border: 2px dashed var(--clr-brown);
+            border-radius: var(--border-radius);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--clr-brown);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                gap: 2rem;
+            }
+        }
+    </style>
+    <!-- Global Javascript functionality -->
+    <script>
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navToggleCheckbox = document.getElementById('nav-toggle-checkbox');
+                if (navToggleCheckbox) navToggleCheckbox.checked = false;
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Trigger for items already in view on load
+        setTimeout(() => {
+            document.querySelectorAll('.fade-in').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    el.classList.add('visible');
+                    observer.unobserve(el);
+                }
+            });
+        }, 100);
+    </script>
+</body>
+
+</html>
